@@ -1,31 +1,25 @@
-![Dhafer Bouthelja. Software quality, embedded systems and developer tooling.](./assets/profile-banner.svg)
+![Dhafer Bouthelja · Software Quality Engineer](./assets/editorial-cover.svg)
 
-# Dhafer Bouthelja
+# Software quality for embedded systems
 
 I turn software quality requirements into checks teams can run, review, and trust.
 
-I work on embedded software quality, with a focus on tracing requirements through architecture and tests. In my personal projects, I build tools that make CI results and quality checks easier for developers to act on.
+My focus is the chain from **requirements → architecture → verification**. I also build tools that make CI feedback easier to act on.
 
-## Featured projects
+## Selected projects
 
-### [FirstGreen CI](https://github.com/Dhafer84/firstgreenci)
+[![FirstGreen CI · Local CI in your terminal](./assets/firstgreen-card.svg)](https://github.com/Dhafer84/firstgreenci)
 
-A CLI that generates a GitHub Actions workflow and runs it locally. When a check fails, the output points to the cause and gives you one next step instead of a wall of logs.
+**FirstGreen CI** generates a GitHub Actions workflow and runs it locally. If a check fails, it points to the cause and suggests what to do next.
 
-```text
-$ firstgreenci run
-✗ Run tests
+[Explore FirstGreen CI →](https://github.com/Dhafer84/firstgreenci)
 
-Cause  : tests/test_addition.py::test_addition failed
-Action : Fix the test or the code it checks, then rerun.
-```
+[![3D Assistant · Voice, motion and Three.js](./assets/assistant-card.svg)](https://github.com/Dhafer84/robot-3d-assistant)
 
-*Example adapted from the project README.*
+**3D Assistant** is an interactive Three.js avatar that answers in text or voice. When webcam tracking is enabled, mirror mode follows head and hand movements.
 
-### [3D Assistant](https://github.com/Dhafer84/robot-3d-assistant)
-
-An interactive Three.js avatar that answers in text or voice. In mirror mode, it can follow head and hand movements when webcam tracking is enabled.
+[Explore 3D Assistant →](https://github.com/Dhafer84/robot-3d-assistant)
 
 ## Connect
 
-[Personal website](https://dhaferbouthelja.me/)
+[Visit my portfolio →](https://dhaferbouthelja.me/)
