@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 274" width="960" height="274">
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101418"/><stop offset="1" stop-color="#202A25"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#B3D79B" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="959" height="273" rx="22" fill="url(#bg)" stroke="#455546"/>
+  <path d="M658 1H937a22 22 0 0 1 22 22v228a22 22 0 0 1-22 22H658Z" fill="url(#grid)"/>
+  <rect x="48" y="47" width="34" height="5" rx="2.5" fill="#B3F255"/>
+  <text x="96" y="54" font-family="ui-monospace,monospace" font-size="19" letter-spacing="2" fill="#B3F255">ENGINEERING PORTFOLIO</text>
+  <text x="45" y="135" font-family="system-ui,sans-serif" font-size="63" font-weight="700" fill="#F6F9F2">Dhafer Bouthelja</text>
+  <text x="48" y="183" font-family="system-ui,sans-serif" font-size="27" fill="#D4DDD1">Software Quality Engineer</text>
+  <text x="48" y="231" font-family="system-ui,sans-serif" font-size="22" fill="#B3F255">Embedded systems  ·  Developer tooling</text>
+  <g transform="translate(681 41)" font-family="ui-monospace,monospace" font-size="16">
+    <path d="M14 26v139" stroke="#8CBF4A" stroke-width="2" fill="none"/>
+    <g fill="#253420" stroke="#90B766">
+      <rect x="36" y="6" width="201" height="43" rx="8"/>
+      <rect x="36" y="74" width="201" height="43" rx="8"/>
+      <rect x="36" y="142" width="201" height="43" rx="8" fill="#324722" stroke="#B3F255"/>
+    </g>
+    <g fill="#B3F255"><circle cx="14" cy="27" r="5"/><circle cx="14" cy="95" r="5"/><circle cx="14" cy="163" r="5"/></g>
+    <g fill="#F0F6E9"><text x="51" y="33">01  Requirements</text><text x="51" y="101">02  Architecture</text><text x="51" y="169">03  Verification</text></g>
+  </g>
+</svg>
