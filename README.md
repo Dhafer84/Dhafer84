@@ -6,13 +6,7 @@ I turn software quality requirements into checks teams can run, review, and trus
 
 My focus is the chain from **requirements → architecture → verification**. I also build tools that make CI feedback easier to act on.
 
-## Selected projects
-
-[![FirstGreen CI · Local CI in your terminal](./assets/firstgreen-card.svg)](https://github.com/Dhafer84/firstgreenci)
-
-**FirstGreen CI** generates a GitHub Actions workflow and runs it locally. If a check fails, it points to the cause and suggests what to do next.
-
-[Explore FirstGreen CI →](https://github.com/Dhafer84/firstgreenci)
+## Featured project
 
 [![3D Assistant · Voice, motion and Three.js](./assets/assistant-card.svg)](https://github.com/Dhafer84/robot-3d-assistant)
 
